@@ -2,6 +2,7 @@ import streamlit as st
 import sys
 import os
 
+
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from api.client import get_faqs, search_faqs, get_languages, get_categories
 

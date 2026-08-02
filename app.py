@@ -5,6 +5,7 @@ Sol menüden Chat, FAQ Listesi ve Dil Seçimi sayfalarına geçiş yapılır.
 
 import streamlit as st
 
+
 # Sayfa yapılandırması — tarayıcı sekmesi başlığı ve ikonu
 st.set_page_config(
     page_title="Sık Sorulan Sorular Bot",
